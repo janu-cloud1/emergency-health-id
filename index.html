@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emergency Health ID</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Emergency Health ID</h1>
+
+        <input type="text" id="name" placeholder="Full Name">
+
+        <input type="text" id="blood" placeholder="Blood Group">
+
+        <input type="text" id="allergies" placeholder="Allergies">
+
+        <input type="text" id="contact" placeholder="Emergency Contact">
+
+        <button onclick="generateQR()">Generate QR Code</button>
+
+        <div id="qrcode"></div>
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
